@@ -1,0 +1,99 @@
+{
+  "review_count": 500,
+  "mean_rating": 4.5,
+  "rating_sentiment": {
+    "negative": {
+      "count": 30,
+      "percentage": 6.0
+    },
+    "neutral": {
+      "count": 38,
+      "percentage": 7.6
+    },
+    "positive": {
+      "count": 432,
+      "percentage": 86.4
+    }
+  },
+  "model_sentiment": {
+    "negative": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "neutral": {
+      "count": 250,
+      "percentage": 50.0
+    },
+    "positive": {
+      "count": 250,
+      "percentage": 50.0
+    }
+  },
+  "agreement": {
+    "count": 262,
+    "percentage": 52.4
+  },
+  "confusion_matrix": {
+    "negative": {
+      "negative": 0,
+      "neutral": 16,
+      "positive": 14
+    },
+    "neutral": {
+      "negative": 0,
+      "neutral": 32,
+      "positive": 6
+    },
+    "positive": {
+      "negative": 0,
+      "neutral": 202,
+      "positive": 230
+    }
+  },
+  "disagreements_by_star_rating": {
+    "1": 12,
+    "2": 18,
+    "3": 6,
+    "4": 54,
+    "5": 148
+  },
+  "data_quality": {
+    "unique_review_texts": 493,
+    "duplicate_rows_beyond_first": 7,
+    "duplicate_text_groups": 7
+  },
+  "prediction_diagnostics": {
+    "mean_top_score": 0.3601,
+    "median_top_score": 0.3561,
+    "minimum_top_score": 0.3373,
+    "maximum_top_score": 0.4167,
+    "top_score_below_0_4_count": 491,
+    "mean_top_two_margin": 0.0233,
+    "median_top_two_margin": 0.0174
+  },
+  "model": {
+    "id": "prajjwal1/bert-mini-mnli",
+    "revision": "2793a188a2d6f995f9e6a5f73d9dd8b7a3a3aaa6",
+    "task": "zero-shot-classification",
+    "candidate_labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "score_interpretation": "relative ranking scores, not calibrated probabilities"
+  },
+  "manual_review": {
+    "sample_size": 20,
+    "status": "complete",
+    "assessment_counts": {
+      "correct": 9,
+      "questionable": 1,
+      "incorrect": 10
+    },
+    "human_sentiment_counts": {
+      "negative": 7,
+      "neutral": 7,
+      "positive": 6
+    }
+  }
+}
